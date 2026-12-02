@@ -25,4 +25,5 @@ container = "/path/to/container.sif"
 # must be valid workspaces according to the allowed/disallowed lists above.
 # Includes may end with `:ro` to indicate read-only paths (e.g. for datasets) or
 # `:rw` to indicate writable paths (e.g. tmp/scratch folders). The `--read-only`
-# option does not affect includes marked in this manner. includes = []
+# option does not affect includes marked in this manner.
+includes = []
